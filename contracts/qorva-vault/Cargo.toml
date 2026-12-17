@@ -1,0 +1,19 @@
+[package]
+name = "qorva-vault"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "QORVA — Quantum-Resilient Vault Architecture smart account for Stellar Protocol 30 (ML-DSA / FIPS 204)"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = "30.0.0"
+
+[dev-dependencies]
+soroban-sdk = { version = "30.0.0", features = ["testutils"] }
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+ml-dsa = "0.1.0-rc.0"
+rand = "0.8"

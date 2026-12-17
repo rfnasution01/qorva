@@ -1,0 +1,25 @@
+# Rust
+/target
+**/*.rs.bk
+Cargo.lock
+test_snapshots/
+
+# Node / Web
+node_modules/
+web/dist/
+web/.vite/
+web/.next/
+.env
+.env.local
+.env*.local
+
+# Stellar / Secrets
+.stellar/
+*.secret.json
+qorva-keys*.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
